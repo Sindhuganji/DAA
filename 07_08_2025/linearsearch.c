@@ -1,5 +1,4 @@
 #include <stdio.h>
-#include <stdio.h>
 int linearsearch(int arr[],int n,int s){
     int i;
     for(i = 0;i < n;i++){
